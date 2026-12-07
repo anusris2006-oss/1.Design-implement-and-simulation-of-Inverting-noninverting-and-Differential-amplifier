@@ -73,36 +73,42 @@ Choose R1 = 1kΩ, Rf=10kΩ
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
+<img width="1420" height="829" alt="image" src="https://github.com/user-attachments/assets/358fe65e-be7d-4a50-b3da-dda21b40fbac" />
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
-
+<img width="1480" height="1080" alt="image" src="https://github.com/user-attachments/assets/df5a286d-319c-44d5-80ed-bc0a15f13cd7" />
 
   **MODEL GRAPH:**
-
+<img width="1600" height="1411" alt="image" src="https://github.com/user-attachments/assets/e34f9490-0e86-4bb3-8c25-f545d442bb78" />
 
   **TABULATION:**
- 
+ <img width="1600" height="456" alt="image" src="https://github.com/user-attachments/assets/b73bcbf2-700d-42d9-93cd-56f3399f9ded" />
 
 **MODEL CALCULATION:**
+<img width="1599" height="575" alt="image" src="https://github.com/user-attachments/assets/ffbac770-2b8f-4183-9d30-1b8aa051cef7" />
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
-
+<img width="1363" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab15571e-7c8a-4c57-9d98-fa2ff91083e9" />
 
   **MODEL GRAPH:**
-
+<img width="1399" height="865" alt="image" src="https://github.com/user-attachments/assets/203c72ab-e0a2-4a46-8b5b-7dda70294028" />
 
   **TABULATION:**
+<img width="1490" height="404" alt="image" src="https://github.com/user-attachments/assets/6ddfc734-dfb6-4bc1-b5f3-287dbb495085" />
+<img width="1600" height="336" alt="image" src="https://github.com/user-attachments/assets/92704498-c6e1-462d-8a20-d45e636038e3" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
-
+<img width="1383" height="1022" alt="image" src="https://github.com/user-attachments/assets/76bbbcc1-5e01-4e16-9831-c5e3f7d4b7a6" />
 
   **MODEL GRAPH:**
-
+<img width="1600" height="1359" alt="image" src="https://github.com/user-attachments/assets/ee0b1902-39ca-40c3-9a8b-9eff16d3a6e4" />
 
   **TABULATION:**
+<img width="1414" height="637" alt="image" src="https://github.com/user-attachments/assets/0435a59e-9171-4c32-bd9c-13f78e04fa2a" />
+<img width="1450" height="583" alt="image" src="https://github.com/user-attachments/assets/98bc5963-7183-4c08-aff8-fce6a2aee297" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -116,7 +122,23 @@ Choose R1 = 1kΩ, Rf=10kΩ
   **LT SPICE**
   **CIRCUIT and Waveform**
   
+  **Inverting amplifier**
+  
+  <img width="701" height="411" alt="Screenshot 2026-10-16 212446" src="https://github.com/user-attachments/assets/d2fc2e57-c173-4363-8554-19943eb78f5f" />
+  <img width="1898" height="375" alt="Screenshot 2026-10-16 210400" src="https://github.com/user-attachments/assets/70f08863-f585-4d25-9b1f-85f821c7e438" />
 
+
+  **Non inverting amplifier**
+  
+  <img width="430" height="388" alt="Screenshot 2026-10-16 212401" src="https://github.com/user-attachments/assets/73ab716f-5831-477b-b9f8-cb51c962e372" />
+  <img width="1900" height="359" alt="Screenshot 2026-10-16 212607" src="https://github.com/user-attachments/assets/6c50170c-373f-401a-b350-645cdda413b3" />
+
+  **Differential amplifier**
+  
+<img width="571" height="255" alt="Screenshot 2026-10-17 092859" src="https://github.com/user-attachments/assets/fce3a9cd-e1b3-4b7c-838e-675662e3a296" />
+<img width="1903" height="373" alt="Screenshot 2026-10-17 092831" src="https://github.com/user-attachments/assets/820538d5-22f3-4f6d-8af3-af82f3704aad" />
+
+  
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
  
